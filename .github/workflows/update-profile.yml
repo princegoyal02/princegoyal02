@@ -1,0 +1,75 @@
+name: Update observatory
+
+# Re-renders the data- and time-dependent assets (observatory sky, contribution galaxy,
+# constellation, language spectrum, telemetry, waveform) and publishes them to the
+# `live` branch as a single orphan commit.  `main` is never committed to by the bot,
+# so the repository history stays clean and nothing inflates contribution statistics
+# (the commit is authored by github-actions[bot] anyway).
+#
+# If a generator fails, its previous output is kept and the step is marked as a
+# warning, so the profile never shows a broken image.
+
+on:
+  schedule:
+    - cron: "17 */4 * * *"        # every four hours (time-of-day lighting at the observer's site)
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/**"
+      - "assets/**"
+      - ".github/workflows/update-profile.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-profile
+  cancel-in-progress: true
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Check out main
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Restore the last published assets (fallback if an API call fails)
+        continue-on-error: true
+        run: |
+          if git fetch --depth=1 origin live; then
+            git checkout origin/live -- assets/statistics/data && echo "restored cached data from live"
+          else
+            echo "no live branch yet - using the data committed on main"
+          fi
+
+      - name: Fetch GitHub data and render dynamic assets
+        id: render
+        continue-on-error: true
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python scripts/generate_all.py --fetch --dynamic
+
+      - name: Publish to the live branch
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout --orphan live
+          git rm -rf --cached . >/dev/null
+          git add -f assets
+          git commit -m "render: $(date -u +'%Y-%m-%d %H:%M UTC') (${{ steps.render.outcome }})" >/dev/null
+          git push --force origin live
+
+      - name: Report
+        run: |
+          echo "render outcome: ${{ steps.render.outcome }}"
+          cat assets/scene/sky_state.json | head -40 || true

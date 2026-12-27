@@ -1,0 +1,5 @@
+# Generators use the Python standard library; only the animated GIF header needs these two.
+Pillow>=10.0
+numpy>=1.26
+# IANA time-zone database for Windows (Linux/macOS ship their own)
+tzdata>=2024.1

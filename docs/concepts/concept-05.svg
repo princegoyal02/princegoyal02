@@ -1,0 +1,142 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1200" height="560" viewBox="0 0 1200 560" role="img" aria-labelledby="title desc">
+<title id="title">Concept 05 - The Time Traveller</title>
+<desc id="desc">One workstation spanning three eras: brass gears and punch cards of 1843, a green-phosphor terminal of 1984, and a holographic interface of 2100, with a time dial above and NOVA holding a pocket watch.</desc>
+<defs>
+<filter id="glow" x="-60%" y="-60%" width="220%" height="220%">
+  <feGaussianBlur stdDeviation="3" result="b"/>
+  <feComponentTransfer in="b" result="g"><feFuncA type="linear" slope="1"/></feComponentTransfer>
+  <feMerge><feMergeNode in="g"/><feMergeNode in="SourceGraphic"/></feMerge>
+</filter>
+<radialGradient id="nova-body" cx="0.35" cy="0.3" r="0.8">
+  <stop offset="0%" stop-color="#FFFFFF"/>
+  <stop offset="45%" stop-color="#E2E8F0"/>
+  <stop offset="100%" stop-color="#8A9BB5"/>
+</radialGradient>
+<linearGradient id="nova-visor" x1="0" y1="0" x2="0" y2="1">
+  <stop offset="0%" stop-color="#101A3A"/>
+  <stop offset="100%" stop-color="#0B1026"/>
+</linearGradient>
+<radialGradient id="nova-ringglow" cx="0.5" cy="0.5" r="0.5">
+  <stop offset="0%" stop-color="#8B5CF6" stop-opacity=".9"/>
+  <stop offset="100%" stop-color="#8B5CF6" stop-opacity="0"/>
+</radialGradient>
+
+<filter id="nova-glow" x="-60%" y="-60%" width="220%" height="220%">
+  <feGaussianBlur stdDeviation="2.2" result="b"/>
+  <feComponentTransfer in="b" result="g"><feFuncA type="linear" slope="1.2"/></feComponentTransfer>
+  <feMerge><feMergeNode in="g"/><feMergeNode in="SourceGraphic"/></feMerge>
+</filter>
+<linearGradient id="eras" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#2A1E12" stop-opacity="1"/><stop offset="38%" stop-color="#0B1A12" stop-opacity="1"/><stop offset="62%" stop-color="#06101F" stop-opacity="1"/><stop offset="100%" stop-color="#0B1026" stop-opacity="1"/></linearGradient>
+<linearGradient id="deskgrad" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#5C4529" stop-opacity="1"/><stop offset="40%" stop-color="#3C3A3A" stop-opacity="1"/><stop offset="70%" stop-color="#1B2440" stop-opacity="1"/><stop offset="100%" stop-color="#11204A" stop-opacity="1"/></linearGradient>
+</defs>
+<rect width="1200" height="560" fill="#050816"/>
+<rect width="1200" height="560" fill="url(#eras)"/>
+<rect y="430" width="1200" height="130" fill="#05070F" opacity=".7"/>
+<path d="M100,170 A1191,1191 0 0 1 1100,170" fill="none" stroke="#E2E8F0" stroke-width="1.2" opacity=".5"/>
+<line x1="176.45" y1="127.86" x2="176.45" y2="147.86" stroke="#E2E8F0" stroke-width="1.5"/>
+<text x="176.45" y="119.86" font-family="'JetBrains Mono','Cascadia Code','Fira Code',Consolas,'SF Mono',Menlo,monospace" font-size="8" font-weight="normal" fill="#E2E8F0" text-anchor="middle" letter-spacing="1.5" >1843 · ANALYTICAL ENGINE</text>
+<line x1="600" y1="50" x2="600" y2="70" stroke="#E2E8F0" stroke-width="1.5"/>
+<text x="600" y="42" font-family="'JetBrains Mono','Cascadia Code','Fira Code',Consolas,'SF Mono',Menlo,monospace" font-size="8" font-weight="normal" fill="#E2E8F0" text-anchor="middle" letter-spacing="1.5" >1984 · TERMINAL</text>
+<line x1="1023.55" y1="127.86" x2="1023.55" y2="147.86" stroke="#E2E8F0" stroke-width="1.5"/>
+<text x="1023.55" y="119.86" font-family="'JetBrains Mono','Cascadia Code','Fira Code',Consolas,'SF Mono',Menlo,monospace" font-size="8" font-weight="normal" fill="#E2E8F0" text-anchor="middle" letter-spacing="1.5" >2100 · HOLOGRAPHIC</text>
+<polygon points="815,76 807,60 823,60" fill="#00E5FF"/>
+<text x="815" y="52" font-family="'JetBrains Mono','Cascadia Code','Fira Code',Consolas,'SF Mono',Menlo,monospace" font-size="8" font-weight="normal" fill="#00E5FF" text-anchor="middle" letter-spacing="2" >NOW · 2026</text>
+<polygon points="132.0,250.0 122.5,258.7 126.4,271.0 113.8,273.8 111.0,286.4 98.7,282.5 90.0,292.0 81.3,282.5 69.0,286.4 66.2,273.8 53.6,271.0 57.5,258.7 48.0,250.0 57.5,241.3 53.6,229.0 66.2,226.2 69.0,213.6 81.3,217.5 90.0,208.0 98.7,217.5 111.0,213.6 113.8,226.2 126.4,229.0 122.5,241.3" fill="none" stroke="#C9A961" stroke-width="2"/><circle cx="90" cy="250" r="12.6" fill="none" stroke="#C9A961" stroke-width="2"/>
+<polygon points="188.0,300.0 181.0,307.7 181.4,318.0 171.2,319.4 164.9,327.6 156.1,322.1 146.0,324.2 142.8,314.4 133.7,309.6 137.6,300.0 133.7,290.4 142.8,285.6 146.0,275.8 156.1,277.9 164.9,272.4 171.2,280.6 181.4,282.0 181.0,292.3" fill="none" stroke="#C9A961" stroke-width="2"/><circle cx="160" cy="300" r="8.4" fill="none" stroke="#C9A961" stroke-width="2"/>
+<polygon points="82.0,340.0 76.3,346.7 75.6,355.6 66.7,356.3 60.0,362.0 53.3,356.3 44.4,355.6 43.7,346.7 38.0,340.0 43.7,333.3 44.4,324.4 53.3,323.7 60.0,318.0 66.7,323.7 75.6,324.4 76.3,333.3" fill="none" stroke="#C9A961" stroke-width="2"/><circle cx="60" cy="340" r="6.6" fill="none" stroke="#C9A961" stroke-width="2"/>
+<rect x="210" y="200" width="14" height="150" rx="3" fill="#3B2A14" stroke="#C9A961"/><rect x="212" y="208" width="10" height="8" fill="#C9A961" opacity="0.35"/><rect x="212" y="222" width="10" height="8" fill="#C9A961" opacity="0.35"/><rect x="212" y="236" width="10" height="8" fill="#C9A961" opacity="0.35"/><rect x="212" y="250" width="10" height="8" fill="#C9A961" opacity="0.35"/><rect x="212" y="264" width="10" height="8" fill="#C9A961" opacity="0.35"/><rect x="212" y="278" width="10" height="8" fill="#C9A961" opacity="0.35"/><rect x="212" y="292" width="10" height="8" fill="#C9A961" opacity="0.35"/><rect x="212" y="306" width="10" height="8" fill="#C9A961" opacity="0.35"/><rect x="212" y="320" width="10" height="8" fill="#C9A961" opacity="0.35"/><rect x="212" y="334" width="10" height="8" fill="#C9A961" opacity="0.35"/>
+<rect x="232" y="200" width="14" height="150" rx="3" fill="#3B2A14" stroke="#C9A961"/><rect x="234" y="208" width="10" height="8" fill="#C9A961" opacity="0.35"/><rect x="234" y="222" width="10" height="8" fill="#C9A961" opacity="0.6"/><rect x="234" y="236" width="10" height="8" fill="#C9A961" opacity="0.85"/><rect x="234" y="250" width="10" height="8" fill="#C9A961" opacity="0.35"/><rect x="234" y="264" width="10" height="8" fill="#C9A961" opacity="0.6"/><rect x="234" y="278" width="10" height="8" fill="#C9A961" opacity="0.85"/><rect x="234" y="292" width="10" height="8" fill="#C9A961" opacity="0.35"/><rect x="234" y="306" width="10" height="8" fill="#C9A961" opacity="0.6"/><rect x="234" y="320" width="10" height="8" fill="#C9A961" opacity="0.85"/><rect x="234" y="334" width="10" height="8" fill="#C9A961" opacity="0.35"/>
+<rect x="254" y="200" width="14" height="150" rx="3" fill="#3B2A14" stroke="#C9A961"/><rect x="256" y="208" width="10" height="8" fill="#C9A961" opacity="0.35"/><rect x="256" y="222" width="10" height="8" fill="#C9A961" opacity="0.85"/><rect x="256" y="236" width="10" height="8" fill="#C9A961" opacity="0.6"/><rect x="256" y="250" width="10" height="8" fill="#C9A961" opacity="0.35"/><rect x="256" y="264" width="10" height="8" fill="#C9A961" opacity="0.85"/><rect x="256" y="278" width="10" height="8" fill="#C9A961" opacity="0.6"/><rect x="256" y="292" width="10" height="8" fill="#C9A961" opacity="0.35"/><rect x="256" y="306" width="10" height="8" fill="#C9A961" opacity="0.85"/><rect x="256" y="320" width="10" height="8" fill="#C9A961" opacity="0.6"/><rect x="256" y="334" width="10" height="8" fill="#C9A961" opacity="0.35"/>
+<rect x="276" y="200" width="14" height="150" rx="3" fill="#3B2A14" stroke="#C9A961"/><rect x="278" y="208" width="10" height="8" fill="#C9A961" opacity="0.35"/><rect x="278" y="222" width="10" height="8" fill="#C9A961" opacity="0.35"/><rect x="278" y="236" width="10" height="8" fill="#C9A961" opacity="0.35"/><rect x="278" y="250" width="10" height="8" fill="#C9A961" opacity="0.35"/><rect x="278" y="264" width="10" height="8" fill="#C9A961" opacity="0.35"/><rect x="278" y="278" width="10" height="8" fill="#C9A961" opacity="0.35"/><rect x="278" y="292" width="10" height="8" fill="#C9A961" opacity="0.35"/><rect x="278" y="306" width="10" height="8" fill="#C9A961" opacity="0.35"/><rect x="278" y="320" width="10" height="8" fill="#C9A961" opacity="0.35"/><rect x="278" y="334" width="10" height="8" fill="#C9A961" opacity="0.35"/>
+<rect x="298" y="200" width="14" height="150" rx="3" fill="#3B2A14" stroke="#C9A961"/><rect x="300" y="208" width="10" height="8" fill="#C9A961" opacity="0.35"/><rect x="300" y="222" width="10" height="8" fill="#C9A961" opacity="0.6"/><rect x="300" y="236" width="10" height="8" fill="#C9A961" opacity="0.85"/><rect x="300" y="250" width="10" height="8" fill="#C9A961" opacity="0.35"/><rect x="300" y="264" width="10" height="8" fill="#C9A961" opacity="0.6"/><rect x="300" y="278" width="10" height="8" fill="#C9A961" opacity="0.85"/><rect x="300" y="292" width="10" height="8" fill="#C9A961" opacity="0.35"/><rect x="300" y="306" width="10" height="8" fill="#C9A961" opacity="0.6"/><rect x="300" y="320" width="10" height="8" fill="#C9A961" opacity="0.85"/><rect x="300" y="334" width="10" height="8" fill="#C9A961" opacity="0.35"/>
+<rect x="320" y="200" width="14" height="150" rx="3" fill="#3B2A14" stroke="#C9A961"/><rect x="322" y="208" width="10" height="8" fill="#C9A961" opacity="0.35"/><rect x="322" y="222" width="10" height="8" fill="#C9A961" opacity="0.85"/><rect x="322" y="236" width="10" height="8" fill="#C9A961" opacity="0.6"/><rect x="322" y="250" width="10" height="8" fill="#C9A961" opacity="0.35"/><rect x="322" y="264" width="10" height="8" fill="#C9A961" opacity="0.85"/><rect x="322" y="278" width="10" height="8" fill="#C9A961" opacity="0.6"/><rect x="322" y="292" width="10" height="8" fill="#C9A961" opacity="0.35"/><rect x="322" y="306" width="10" height="8" fill="#C9A961" opacity="0.85"/><rect x="322" y="320" width="10" height="8" fill="#C9A961" opacity="0.6"/><rect x="322" y="334" width="10" height="8" fill="#C9A961" opacity="0.35"/>
+<rect x="60" y="400" width="90" height="40" rx="2" fill="#E8DCC0" transform="rotate(-6 105 420)"/>
+<rect x="68" y="408" width="3" height="5" fill="#2A1E12" transform="rotate(-6 105 420)"/><rect x="75" y="416" width="3" height="5" fill="#2A1E12" transform="rotate(-6 105 420)"/><rect x="82" y="424" width="3" height="5" fill="#2A1E12" transform="rotate(-6 105 420)"/><rect x="89" y="432" width="3" height="5" fill="#2A1E12" transform="rotate(-6 105 420)"/><rect x="96" y="408" width="3" height="5" fill="#2A1E12" transform="rotate(-6 105 420)"/><rect x="103" y="416" width="3" height="5" fill="#2A1E12" transform="rotate(-6 105 420)"/><rect x="110" y="424" width="3" height="5" fill="#2A1E12" transform="rotate(-6 105 420)"/><rect x="117" y="432" width="3" height="5" fill="#2A1E12" transform="rotate(-6 105 420)"/><rect x="124" y="408" width="3" height="5" fill="#2A1E12" transform="rotate(-6 105 420)"/><rect x="131" y="416" width="3" height="5" fill="#2A1E12" transform="rotate(-6 105 420)"/>
+<rect x="68" y="394" width="90" height="40" rx="2" fill="#E8DCC0" transform="rotate(-6 113 414)"/>
+<rect x="76" y="402" width="3" height="5" fill="#2A1E12" transform="rotate(-6 113 414)"/><rect x="83" y="410" width="3" height="5" fill="#2A1E12" transform="rotate(-6 113 414)"/><rect x="90" y="418" width="3" height="5" fill="#2A1E12" transform="rotate(-6 113 414)"/><rect x="97" y="426" width="3" height="5" fill="#2A1E12" transform="rotate(-6 113 414)"/><rect x="104" y="402" width="3" height="5" fill="#2A1E12" transform="rotate(-6 113 414)"/><rect x="111" y="410" width="3" height="5" fill="#2A1E12" transform="rotate(-6 113 414)"/><rect x="118" y="418" width="3" height="5" fill="#2A1E12" transform="rotate(-6 113 414)"/><rect x="125" y="426" width="3" height="5" fill="#2A1E12" transform="rotate(-6 113 414)"/><rect x="132" y="402" width="3" height="5" fill="#2A1E12" transform="rotate(-6 113 414)"/><rect x="139" y="410" width="3" height="5" fill="#2A1E12" transform="rotate(-6 113 414)"/>
+<rect x="76" y="388" width="90" height="40" rx="2" fill="#E8DCC0" transform="rotate(-6 121 408)"/>
+<rect x="84" y="396" width="3" height="5" fill="#2A1E12" transform="rotate(-6 121 408)"/><rect x="91" y="404" width="3" height="5" fill="#2A1E12" transform="rotate(-6 121 408)"/><rect x="98" y="412" width="3" height="5" fill="#2A1E12" transform="rotate(-6 121 408)"/><rect x="105" y="420" width="3" height="5" fill="#2A1E12" transform="rotate(-6 121 408)"/><rect x="112" y="396" width="3" height="5" fill="#2A1E12" transform="rotate(-6 121 408)"/><rect x="119" y="404" width="3" height="5" fill="#2A1E12" transform="rotate(-6 121 408)"/><rect x="126" y="412" width="3" height="5" fill="#2A1E12" transform="rotate(-6 121 408)"/><rect x="133" y="420" width="3" height="5" fill="#2A1E12" transform="rotate(-6 121 408)"/><rect x="140" y="396" width="3" height="5" fill="#2A1E12" transform="rotate(-6 121 408)"/><rect x="147" y="404" width="3" height="5" fill="#2A1E12" transform="rotate(-6 121 408)"/>
+<line x1="330" y1="0" x2="330" y2="150" stroke="#C9A961"/><ellipse cx="330" cy="165" rx="12" ry="16" fill="#F8D48A" opacity=".9" filter="url(#glow)"/>
+<rect x="470" y="250" width="200" height="150" rx="10" fill="#C9C2B2" stroke="#8A8372"/>
+<rect x="488" y="266" width="164" height="112" rx="8" fill="#031208"/>
+<text x="496" y="284" font-family="'JetBrains Mono','Cascadia Code','Fira Code',Consolas,'SF Mono',Menlo,monospace" font-size="9" font-weight="normal" fill="#5EF38C" text-anchor="start" opacity="0.9" >&gt; login prince</text>
+<text x="496" y="300" font-family="'JetBrains Mono','Cascadia Code','Fira Code',Consolas,'SF Mono',Menlo,monospace" font-size="9" font-weight="normal" fill="#5EF38C" text-anchor="start" opacity="0.9" >&gt; cd /observatory</text>
+<text x="496" y="316" font-family="'JetBrains Mono','Cascadia Code','Fira Code',Consolas,'SF Mono',Menlo,monospace" font-size="9" font-weight="normal" fill="#5EF38C" text-anchor="start" opacity="0.9" >&gt; ./analyze capture.pcap</text>
+<text x="496" y="332" font-family="'JetBrains Mono','Cascadia Code','Fira Code',Consolas,'SF Mono',Menlo,monospace" font-size="9" font-weight="normal" fill="#5EF38C" text-anchor="start" opacity="0.9" >  flows: 35  apps: 18</text>
+<text x="496" y="348" font-family="'JetBrains Mono','Cascadia Code','Fira Code',Consolas,'SF Mono',Menlo,monospace" font-size="9" font-weight="normal" fill="#5EF38C" text-anchor="start" opacity="0.9" >&gt; _</text>
+<rect x="690" y="300" width="60" height="100" rx="3" fill="#C9C2B2" stroke="#8A8372"/><rect x="698" y="312" width="44" height="6" fill="#55504A"/><rect x="698" y="326" width="44" height="6" fill="#55504A"/>
+<rect x="420" y="380" width="40" height="40" rx="2" fill="#1F2937" stroke="#4B5563"/><rect x="432" y="384" width="16" height="10" fill="#9CA3AF"/>
+<polygon points="900,200 1150,180 1150,340 900,360" fill="#00E5FF" opacity=".08" stroke="#00E5FF" stroke-width=".8"/>
+<polygon points="880,240 1000,232 1000,420 880,428" fill="#8B5CF6" opacity=".1" stroke="#8B5CF6" stroke-width=".8"/>
+<text x="1041.3" y="247.55" font-family="'JetBrains Mono','Cascadia Code','Fira Code',Consolas,'SF Mono',Menlo,monospace" font-size="12.66" font-weight="normal" fill="#7DD3FC" text-anchor="start" opacity="0.68" >λ</text>
+<text x="1141.35" y="298.6" font-family="'JetBrains Mono','Cascadia Code','Fira Code',Consolas,'SF Mono',Menlo,monospace" font-size="9.34" font-weight="normal" fill="#7DD3FC" text-anchor="start" opacity="0.44" >∑</text>
+<text x="1093.37" y="280.17" font-family="'JetBrains Mono','Cascadia Code','Fira Code',Consolas,'SF Mono',Menlo,monospace" font-size="11.54" font-weight="normal" fill="#7DD3FC" text-anchor="start" opacity="0.62" >01</text>
+<text x="918.04" y="223.49" font-family="'JetBrains Mono','Cascadia Code','Fira Code',Consolas,'SF Mono',Menlo,monospace" font-size="9.63" font-weight="normal" fill="#7DD3FC" text-anchor="start" opacity="0.6" >∂</text>
+<text x="1136.31" y="223.4" font-family="'JetBrains Mono','Cascadia Code','Fira Code',Consolas,'SF Mono',Menlo,monospace" font-size="10.27" font-weight="normal" fill="#7DD3FC" text-anchor="start" opacity="0.9" >∂</text>
+<text x="1003.46" y="280.06" font-family="'JetBrains Mono','Cascadia Code','Fira Code',Consolas,'SF Mono',Menlo,monospace" font-size="9.45" font-weight="normal" fill="#7DD3FC" text-anchor="start" opacity="0.5" >λ</text>
+<text x="1036.65" y="310.29" font-family="'JetBrains Mono','Cascadia Code','Fira Code',Consolas,'SF Mono',Menlo,monospace" font-size="10.88" font-weight="normal" fill="#7DD3FC" text-anchor="start" opacity="0.79" >π</text>
+<text x="1137.34" y="296.19" font-family="'JetBrains Mono','Cascadia Code','Fira Code',Consolas,'SF Mono',Menlo,monospace" font-size="12.14" font-weight="normal" fill="#7DD3FC" text-anchor="start" opacity="0.6" >∂</text>
+<text x="974.15" y="252.54" font-family="'JetBrains Mono','Cascadia Code','Fira Code',Consolas,'SF Mono',Menlo,monospace" font-size="8.89" font-weight="normal" fill="#7DD3FC" text-anchor="start" opacity="0.75" >∫</text>
+<text x="910.3" y="243.08" font-family="'JetBrains Mono','Cascadia Code','Fira Code',Consolas,'SF Mono',Menlo,monospace" font-size="9.39" font-weight="normal" fill="#7DD3FC" text-anchor="start" opacity="0.39" >ψ</text>
+<text x="1098.56" y="310.17" font-family="'JetBrains Mono','Cascadia Code','Fira Code',Consolas,'SF Mono',Menlo,monospace" font-size="12.52" font-weight="normal" fill="#7DD3FC" text-anchor="start" opacity="0.68" >01</text>
+<text x="909.54" y="330.45" font-family="'JetBrains Mono','Cascadia Code','Fira Code',Consolas,'SF Mono',Menlo,monospace" font-size="12.38" font-weight="normal" fill="#7DD3FC" text-anchor="start" opacity="0.39" >π</text>
+<text x="1012.69" y="286.42" font-family="'JetBrains Mono','Cascadia Code','Fira Code',Consolas,'SF Mono',Menlo,monospace" font-size="11.85" font-weight="normal" fill="#7DD3FC" text-anchor="start" opacity="0.51" >⟨ψ|</text>
+<text x="1063.87" y="217.86" font-family="'JetBrains Mono','Cascadia Code','Fira Code',Consolas,'SF Mono',Menlo,monospace" font-size="7.48" font-weight="normal" fill="#7DD3FC" text-anchor="start" opacity="0.77" >∫</text>
+<text x="1039.2" y="300.85" font-family="'JetBrains Mono','Cascadia Code','Fira Code',Consolas,'SF Mono',Menlo,monospace" font-size="11.14" font-weight="normal" fill="#7DD3FC" text-anchor="start" opacity="0.73" >⟨ψ|</text>
+<text x="926.23" y="207.07" font-family="'JetBrains Mono','Cascadia Code','Fira Code',Consolas,'SF Mono',Menlo,monospace" font-size="12.72" font-weight="normal" fill="#7DD3FC" text-anchor="start" opacity="0.54" >λ</text>
+<text x="946.06" y="268.88" font-family="'JetBrains Mono','Cascadia Code','Fira Code',Consolas,'SF Mono',Menlo,monospace" font-size="7.91" font-weight="normal" fill="#7DD3FC" text-anchor="start" opacity="0.39" >∇</text>
+<text x="965.67" y="225.22" font-family="'JetBrains Mono','Cascadia Code','Fira Code',Consolas,'SF Mono',Menlo,monospace" font-size="7.22" font-weight="normal" fill="#7DD3FC" text-anchor="start" opacity="0.84" >∫</text>
+<text x="1077.18" y="337" font-family="'JetBrains Mono','Cascadia Code','Fira Code',Consolas,'SF Mono',Menlo,monospace" font-size="12.62" font-weight="normal" fill="#7DD3FC" text-anchor="start" opacity="0.47" >⟨ψ|</text>
+<text x="1124.19" y="325.13" font-family="'JetBrains Mono','Cascadia Code','Fira Code',Consolas,'SF Mono',Menlo,monospace" font-size="8.07" font-weight="normal" fill="#7DD3FC" text-anchor="start" opacity="0.66" >ψ</text>
+<text x="1012.06" y="202.94" font-family="'JetBrains Mono','Cascadia Code','Fira Code',Consolas,'SF Mono',Menlo,monospace" font-size="8.27" font-weight="normal" fill="#7DD3FC" text-anchor="start" opacity="0.51" >∇</text>
+<text x="1093.39" y="333" font-family="'JetBrains Mono','Cascadia Code','Fira Code',Consolas,'SF Mono',Menlo,monospace" font-size="9.74" font-weight="normal" fill="#7DD3FC" text-anchor="start" opacity="0.53" >∂</text>
+<text x="951.6" y="348.75" font-family="'JetBrains Mono','Cascadia Code','Fira Code',Consolas,'SF Mono',Menlo,monospace" font-size="8.99" font-weight="normal" fill="#7DD3FC" text-anchor="start" opacity="0.36" >∇</text>
+<text x="910.04" y="277.31" font-family="'JetBrains Mono','Cascadia Code','Fira Code',Consolas,'SF Mono',Menlo,monospace" font-size="11.78" font-weight="normal" fill="#7DD3FC" text-anchor="start" opacity="0.84" >∂</text>
+<circle cx="1040" cy="290" r="36" fill="none" stroke="#00E5FF" stroke-width="1"/><ellipse cx="1040" cy="290" rx="36" ry="12" fill="none" stroke="#00E5FF" stroke-width=".7" opacity=".7"/>
+<ellipse cx="1040" cy="290" rx="12" ry="36" fill="none" stroke="#8B5CF6" stroke-width=".7" opacity=".7"/>
+<polygon points="30,430 1170,430 1200,470 0,470" fill="url(#deskgrad)" stroke="#2A3658"/>
+<g transform="translate(600,440) scale(0.95)">
+  <rect x="-34" y="18" width="68" height="78" rx="12" fill="#121A33" stroke="#2A3658" stroke-width="1"/>
+  <path d="M-30,52 c0,-22 12,-32 30,-32 c18,0 30,10 30,32 v30 h-60 z" fill="#2B3A4F"/>
+  <path d="M-26,40 c-10,-6 -20,-14 -24,-26" fill="none" stroke="#2B3A4F" stroke-width="9" stroke-linecap="round"/>
+  <path d="M26,40 c10,-6 20,-14 24,-26" fill="none" stroke="#2B3A4F" stroke-width="9" stroke-linecap="round"/>
+  <rect x="-5" y="4" width="10" height="16" fill="#C99A7A"/>
+  <circle cx="0" cy="-2" r="19" fill="#D6A78A"/>
+  <path d="M-19,-6 c0,-16 10,-24 19,-24 c9,0 19,8 19,24 c-6,-7 -12,-9 -19,-9 c-7,0 -13,2 -19,9 z" fill="#1A1326"/>
+</g>
+<g transform="translate(820,470) scale(0.85)" class="">
+ <g class="">
+  <!-- magnetic propulsion ring -->
+  <ellipse cx="0" cy="34" rx="22" ry="7" fill="url(#nova-ringglow)" class="nova-ring"/>
+  <ellipse cx="0" cy="30" rx="17" ry="4.5" fill="none" stroke="#8B5CF6" stroke-width="1.6" opacity=".9"/>
+  <ellipse cx="0" cy="30" rx="10" ry="2.4" fill="none" stroke="#00E5FF" stroke-width="1" opacity=".7" class="nova-ring"/>
+  <!-- arms -->
+  <g class="">
+    <path d="M21,4 L29,13" stroke="#B9C4D6" stroke-width="3" stroke-linecap="round"/>
+    <circle cx="30" cy="14" r="3" fill="#E2E8F0" stroke="#8A9BB5" stroke-width=".8"/>
+  </g>
+  <path d="M-21,4 L-29,13" stroke="#B9C4D6" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="-30" cy="14" r="3" fill="#E2E8F0" stroke="#8A9BB5" stroke-width=".8"/>
+  <!-- antenna -->
+  <line x1="0" y1="-22" x2="0" y2="-30" stroke="#B9C4D6" stroke-width="1.6"/>
+  <circle cx="0" cy="-31.5" r="2.4" fill="#00E5FF" class="nova-tip" filter="url(#nova-glow)"/>
+  <!-- body -->
+  <circle cx="0" cy="0" r="22" fill="url(#nova-body)" stroke="#C7D2E3" stroke-width=".8"/>
+  <ellipse cx="-8" cy="-13" rx="6" ry="3.2" fill="#FFFFFF" opacity=".35" transform="rotate(-25 -8 -13)"/>
+  <circle cx="-17" cy="8" r="1.6" fill="#8B5CF6" opacity=".9"/>
+  <circle cx="17" cy="8" r="1.6" fill="#8B5CF6" opacity=".9"/>
+  <!-- visor -->
+  <rect x="-16" y="-10" width="32" height="16" rx="7" fill="url(#nova-visor)" stroke="#1B2A4A" stroke-width=".8"/>
+  <g filter="url(#nova-glow)"><rect class="nova-blink" x="-12" y="-5" width="8" height="6.5" rx="2.5" fill="#00E5FF"/><path d="M4,-1 q4,-5 8,0" stroke="#00E5FF" stroke-width="2.2" fill="none" stroke-linecap="round"/></g>
+  
+  
+ </g>
+</g>
+<circle cx="852" cy="486" r="7" fill="#C9A961" stroke="#8A6A2A"/><line x1="852" y1="486" x2="852" y2="481" stroke="#2A1E12"/><line x1="852" y1="486" x2="856" y2="486" stroke="#2A1E12"/>
+<text x="600" y="520" font-family="'JetBrains Mono','Cascadia Code','Fira Code',Consolas,'SF Mono',Menlo,monospace" font-size="7" font-weight="normal" fill="#64748B" text-anchor="middle" letter-spacing="1.6" >P. GOYAL · WORKSTATION ACROSS 257 YEARS</text>
+<rect x="24" y="490" width="430" height="48" rx="4" fill="#050816" opacity=".82" stroke="#1E293B"/>
+<rect x="24" y="490" width="4" height="48" fill="#00E5FF"/>
+<text x="40" y="510" font-family="'JetBrains Mono','Cascadia Code','Fira Code',Consolas,'SF Mono',Menlo,monospace" font-size="9" font-weight="normal" fill="#00E5FF" text-anchor="start" letter-spacing="3" >CONCEPT 05</text>
+<text x="40" y="528" font-family="'Segoe UI','Inter','Helvetica Neue',Arial,sans-serif" font-size="15" font-weight="600" fill="#E2E8F0" text-anchor="start" letter-spacing="1.5" >THE TIME TRAVELLER</text>
+<text x="448" y="528" font-family="'JetBrains Mono','Cascadia Code','Fira Code',Consolas,'SF Mono',Menlo,monospace" font-size="8" font-weight="normal" fill="#64748B" text-anchor="end" >1843 → 1984 → 2100 · one desk, three eras</text>
+</svg>

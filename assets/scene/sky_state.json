@@ -1,0 +1,89 @@
+{
+ "rendered_at_local": "2026-12-27T21:55+05:30",
+ "phase": "night",
+ "phase_method": "solar altitude",
+ "sun_altitude_deg": -55.01,
+ "sunrise": "07:23",
+ "sunset": "17:36",
+ "season": "winter",
+ "moon": {
+  "elongation_deg": 230.59,
+  "illuminated_fraction": 0.8174,
+  "age_days": 18.92,
+  "waxing": false,
+  "name": "Waning Gibbous"
+ },
+ "planets": [
+  {
+   "name": "Mercury",
+   "a_au": 0.3871,
+   "x_au": -0.02809,
+   "y_au": -0.46295,
+   "r_au": 0.4638,
+   "longitude_deg": 266.53
+  },
+  {
+   "name": "Venus",
+   "a_au": 0.7233,
+   "x_au": -0.50265,
+   "y_au": 0.51206,
+   "r_au": 0.7175,
+   "longitude_deg": 134.47
+  },
+  {
+   "name": "Earth",
+   "a_au": 1.0,
+   "x_au": -0.0951,
+   "y_au": 0.97883,
+   "r_au": 0.9834,
+   "longitude_deg": 95.55
+  },
+  {
+   "name": "Mars",
+   "a_au": 1.5237,
+   "x_au": -0.97869,
+   "y_au": 1.31985,
+   "r_au": 1.6431,
+   "longitude_deg": 126.56
+  },
+  {
+   "name": "Jupiter",
+   "a_au": 5.2029,
+   "x_au": -3.96937,
+   "y_au": 3.55989,
+   "r_au": 5.3319,
+   "longitude_deg": 138.11
+  },
+  {
+   "name": "Saturn",
+   "a_au": 9.5363,
+   "x_au": 9.12571,
+   "y_au": 2.25525,
+   "r_au": 9.4003,
+   "longitude_deg": 13.88
+  },
+  {
+   "name": "Uranus",
+   "a_au": 19.1886,
+   "x_au": 8.61788,
+   "y_au": 17.40341,
+   "r_au": 19.4203,
+   "longitude_deg": 63.66
+  },
+  {
+   "name": "Neptune",
+   "a_au": 30.07,
+   "x_au": 29.82139,
+   "y_au": 1.65198,
+   "r_au": 29.8671,
+   "longitude_deg": 3.17
+  }
+ ],
+ "observer": {
+  "place": "Maur Mandi, Punjab, India",
+  "timezone": "Asia/Kolkata",
+  "utc_offset_hours": 5.5,
+  "latitude": 29.98,
+  "longitude": 75.25
+ }
+}
