@@ -1,0 +1,81 @@
+{
+ "Prince770445": {
+  "Python": 235251,
+  "HTML": 19975
+ },
+ "Knowledge-Max": {
+  "Python": 867470,
+  "TypeScript": 440656,
+  "PowerShell": 4210,
+  "CSS": 3198,
+  "JavaScript": 3079,
+  "Dockerfile": 2916,
+  "Mako": 505,
+  "Shell": 179
+ },
+ "Portfolio-prince": {
+  "TypeScript": 137267,
+  "JavaScript": 29410,
+  "CSS": 21056,
+  "HTML": 1865
+ },
+ "-PavBhaji-Challenge": {
+  "Python": 210308,
+  "Jupyter Notebook": 20328
+ },
+ "Saas---Model": {
+  "HTML": 408507,
+  "Python": 142215
+ },
+ "FSD-2-": {
+  "Python": 19484050,
+  "JavaScript": 63650,
+  "PowerShell": 37868,
+  "CSS": 26243,
+  "C": 8654,
+  "HTML": 2881,
+  "Batchfile": 2659,
+  "Dockerfile": 1329,
+  "Go Template": 712
+ },
+ "seating-plan": {
+  "JavaScript": 12401,
+  "CSS": 7758,
+  "HTML": 366
+ },
+ "experiment-1": {
+  "JavaScript": 2397,
+  "CSS": 1760,
+  "HTML": 361
+ },
+ "projectmain": {
+  "JavaScript": 68264,
+  "CSS": 10100,
+  "Batchfile": 4164,
+  "PowerShell": 2843,
+  "HTML": 998
+ },
+ "Adavanced-Packet-Analyzer": {
+  "C++": 664909,
+  "Python": 81757,
+  "CMake": 12563
+ },
+ "MLProject-ChurnPrediction": {
+  "Jupyter Notebook": 990624,
+  "HTML": 5365,
+  "Python": 5067
+ },
+ "book23BDA70038": {
+  "JavaScript": 1792
+ },
+ "SCT_DS_4": {
+  "Jupyter Notebook": 220478
+ },
+ "SCT_DS_3": {
+  "Jupyter Notebook": 485126
+ },
+ "SCT_DS_2": {
+  "Jupyter Notebook": 240186
+ },
+ "SCT_DS_1": {}
+}

@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="540" height="420" viewBox="0 0 540 420" role="img" aria-labelledby="title desc">
+<title id="title">Language distribution</title>
+<desc id="desc">Radial chart of bytes of code per language across original public repositories: Python 35.2%, Jupyter Notebook 22.1%, C++ 15.2%, TypeScript 13.2%, HTML 9.9%, JavaScript 2.7%, CSS 1.0%, CMake 0.3%.</desc>
+<style>
+.arc { stroke-dasharray: 2000; stroke-dashoffset: 2000; animation: draw 2.4s ease-out forwards; }
+@keyframes draw { to { stroke-dashoffset: 0 } }
+.spin { animation: spin 60s linear infinite; transform-origin: 200px 220px; }
+@keyframes spin { to { transform: rotate(360deg) } }
+</style>
+<defs>
+<filter id="glow" x="-60%" y="-60%" width="220%" height="220%">
+  <feGaussianBlur stdDeviation="2" result="b"/>
+  <feComponentTransfer in="b" result="g"><feFuncA type="linear" slope="1"/></feComponentTransfer>
+  <feMerge><feMergeNode in="g"/><feMergeNode in="SourceGraphic"/></feMerge>
+</filter>
+</defs>
+<rect width="540" height="420" fill="#050816"/>
+<text x="18" y="24" font-family="'Segoe UI','Inter','Helvetica Neue',Arial,sans-serif" font-size="11" font-weight="600" fill="#E2E8F0" text-anchor="start" letter-spacing="3" >LANGUAGE SPECTRUM</text>
+<text x="18" y="40" font-family="'JetBrains Mono','Cascadia Code','Fira Code',Consolas,'SF Mono',Menlo,monospace" font-size="7.5" font-weight="normal" fill="#00E5FF" text-anchor="start" letter-spacing="0.8" >bytes of code · original public repositories · vendored envs excluded</text>
+<g class="spin"><circle cx="200" cy="220" r="40" fill="none" stroke="#1E293B" stroke-width=".5" stroke-dasharray="1 4"/><circle cx="200" cy="220" r="54" fill="none" stroke="#1E293B" stroke-width=".5" stroke-dasharray="1 4"/><circle cx="200" cy="220" r="68" fill="none" stroke="#1E293B" stroke-width=".5" stroke-dasharray="1 4"/><circle cx="200" cy="220" r="82" fill="none" stroke="#1E293B" stroke-width=".5" stroke-dasharray="1 4"/><circle cx="200" cy="220" r="96" fill="none" stroke="#1E293B" stroke-width=".5" stroke-dasharray="1 4"/><circle cx="200" cy="220" r="110" fill="none" stroke="#1E293B" stroke-width=".5" stroke-dasharray="1 4"/><circle cx="200" cy="220" r="124" fill="none" stroke="#1E293B" stroke-width=".5" stroke-dasharray="1 4"/><circle cx="200" cy="220" r="138" fill="none" stroke="#1E293B" stroke-width=".5" stroke-dasharray="1 4"/><circle cx="200" cy="220" r="152" fill="none" stroke="#1E293B" stroke-width=".5" stroke-dasharray="1 4"/><circle cx="200" cy="220" r="166" fill="none" stroke="#1E293B" stroke-width=".5" stroke-dasharray="1 4"/></g>
+<circle cx="200" cy="220" r="150" fill="none" stroke="#00E5FF" stroke-width="9" opacity=".08"/>
+<path class="arc" style="animation-delay:0s" d="M200,70 A150,150 0 0 1 320.24,309.68" fill="none" stroke="#00E5FF" stroke-width="9" stroke-linecap="round" opacity=".9"/>
+<circle cx="200" cy="70" r="2.2" fill="#00E5FF" filter="url(#glow)"/>
+<circle cx="200" cy="220" r="135" fill="none" stroke="#67E8F9" stroke-width="9" opacity=".08"/>
+<path class="arc" style="animation-delay:0.15s" d="M200,85 A135,135 0 0 1 332.8,195.75" fill="none" stroke="#67E8F9" stroke-width="9" stroke-linecap="round" opacity=".9"/>
+<circle cx="200" cy="85" r="2.2" fill="#67E8F9" filter="url(#glow)"/>
+<circle cx="200" cy="220" r="120" fill="none" stroke="#8B5CF6" stroke-width="9" opacity=".08"/>
+<path class="arc" style="animation-delay:0.3s" d="M200,100 A120,120 0 0 1 298.08,150.86" fill="none" stroke="#8B5CF6" stroke-width="9" stroke-linecap="round" opacity=".9"/>
+<circle cx="200" cy="100" r="2.2" fill="#8B5CF6" filter="url(#glow)"/>
+<circle cx="200" cy="220" r="105" fill="none" stroke="#7DD3FC" stroke-width="9" opacity=".08"/>
+<path class="arc" style="animation-delay:0.45s" d="M200,115 A105,105 0 0 1 277.59,149.26" fill="none" stroke="#7DD3FC" stroke-width="9" stroke-linecap="round" opacity=".9"/>
+<circle cx="200" cy="115" r="2.2" fill="#7DD3FC" filter="url(#glow)"/>
+<circle cx="200" cy="220" r="90" fill="none" stroke="#C4B5FD" stroke-width="9" opacity=".08"/>
+<path class="arc" style="animation-delay:0.6s" d="M200,130 A90,90 0 0 1 252.42,146.84" fill="none" stroke="#C4B5FD" stroke-width="9" stroke-linecap="round" opacity=".9"/>
+<circle cx="200" cy="130" r="2.2" fill="#C4B5FD" filter="url(#glow)"/>
+<circle cx="200" cy="220" r="75" fill="none" stroke="#A5B4FC" stroke-width="9" opacity=".08"/>
+<path class="arc" style="animation-delay:0.75s" d="M200,145 A75,75 0 0 1 212.6,146.07" fill="none" stroke="#A5B4FC" stroke-width="9" stroke-linecap="round" opacity=".9"/>
+<circle cx="200" cy="145" r="2.2" fill="#A5B4FC" filter="url(#glow)"/>
+<circle cx="200" cy="220" r="60" fill="none" stroke="#93C5FD" stroke-width="9" opacity=".08"/>
+<path class="arc" style="animation-delay:0.9s" d="M200,160 A60,60 0 0 1 203.79,160.12" fill="none" stroke="#93C5FD" stroke-width="9" stroke-linecap="round" opacity=".9"/>
+<circle cx="200" cy="160" r="2.2" fill="#93C5FD" filter="url(#glow)"/>
+<circle cx="200" cy="220" r="45" fill="none" stroke="#94A3B8" stroke-width="9" opacity=".08"/>
+<path class="arc" style="animation-delay:1.05s" d="M200,175 A45,45 0 0 1 200.81,175.01" fill="none" stroke="#94A3B8" stroke-width="9" stroke-linecap="round" opacity=".9"/>
+<circle cx="200" cy="175" r="2.2" fill="#94A3B8" filter="url(#glow)"/>
+<circle cx="200" cy="220" r="28" fill="#0B1026" stroke="#1E293B"/>
+<text x="200" y="218" font-family="'Segoe UI','Inter','Helvetica Neue',Arial,sans-serif" font-size="16" font-weight="600" fill="#E2E8F0" text-anchor="middle" >13</text>
+<text x="200" y="231" font-family="'JetBrains Mono','Cascadia Code','Fira Code',Consolas,'SF Mono',Menlo,monospace" font-size="7" font-weight="normal" fill="#64748B" text-anchor="middle" >languages</text>
+<rect x="378" y="77" width="4" height="18" rx="2" fill="#00E5FF"/>
+<text x="390" y="85" font-family="'JetBrains Mono','Cascadia Code','Fira Code',Consolas,'SF Mono',Menlo,monospace" font-size="9.5" font-weight="normal" fill="#E2E8F0" text-anchor="start" >Python</text>
+<text x="390" y="97" font-family="'JetBrains Mono','Cascadia Code','Fira Code',Consolas,'SF Mono',Menlo,monospace" font-size="7.5" font-weight="normal" fill="#64748B" text-anchor="start" >35.2%  ·  1501 KB</text>
+<rect x="378" y="109" width="4" height="18" rx="2" fill="#67E8F9"/>
+<text x="390" y="117" font-family="'JetBrains Mono','Cascadia Code','Fira Code',Consolas,'SF Mono',Menlo,monospace" font-size="9.5" font-weight="normal" fill="#E2E8F0" text-anchor="start" >Jupyter Notebook</text>
+<text x="390" y="129" font-family="'JetBrains Mono','Cascadia Code','Fira Code',Consolas,'SF Mono',Menlo,monospace" font-size="7.5" font-weight="normal" fill="#64748B" text-anchor="start" >22.1%  ·  943 KB</text>
+<rect x="378" y="141" width="4" height="18" rx="2" fill="#8B5CF6"/>
+<text x="390" y="149" font-family="'JetBrains Mono','Cascadia Code','Fira Code',Consolas,'SF Mono',Menlo,monospace" font-size="9.5" font-weight="normal" fill="#E2E8F0" text-anchor="start" >C++</text>
+<text x="390" y="161" font-family="'JetBrains Mono','Cascadia Code','Fira Code',Consolas,'SF Mono',Menlo,monospace" font-size="7.5" font-weight="normal" fill="#64748B" text-anchor="start" >15.2%  ·  649 KB</text>
+<rect x="378" y="173" width="4" height="18" rx="2" fill="#7DD3FC"/>
+<text x="390" y="181" font-family="'JetBrains Mono','Cascadia Code','Fira Code',Consolas,'SF Mono',Menlo,monospace" font-size="9.5" font-weight="normal" fill="#E2E8F0" text-anchor="start" >TypeScript</text>
+<text x="390" y="193" font-family="'JetBrains Mono','Cascadia Code','Fira Code',Consolas,'SF Mono',Menlo,monospace" font-size="7.5" font-weight="normal" fill="#64748B" text-anchor="start" >13.2%  ·  564 KB</text>
+<rect x="378" y="205" width="4" height="18" rx="2" fill="#C4B5FD"/>
+<text x="390" y="213" font-family="'JetBrains Mono','Cascadia Code','Fira Code',Consolas,'SF Mono',Menlo,monospace" font-size="9.5" font-weight="normal" fill="#E2E8F0" text-anchor="start" >HTML</text>
+<text x="390" y="225" font-family="'JetBrains Mono','Cascadia Code','Fira Code',Consolas,'SF Mono',Menlo,monospace" font-size="7.5" font-weight="normal" fill="#64748B" text-anchor="start" >9.9%  ·  422 KB</text>
+<rect x="378" y="237" width="4" height="18" rx="2" fill="#A5B4FC"/>
+<text x="390" y="245" font-family="'JetBrains Mono','Cascadia Code','Fira Code',Consolas,'SF Mono',Menlo,monospace" font-size="9.5" font-weight="normal" fill="#E2E8F0" text-anchor="start" >JavaScript</text>
+<text x="390" y="257" font-family="'JetBrains Mono','Cascadia Code','Fira Code',Consolas,'SF Mono',Menlo,monospace" font-size="7.5" font-weight="normal" fill="#64748B" text-anchor="start" >2.7%  ·  115 KB</text>
+<rect x="378" y="269" width="4" height="18" rx="2" fill="#93C5FD"/>
+<text x="390" y="277" font-family="'JetBrains Mono','Cascadia Code','Fira Code',Consolas,'SF Mono',Menlo,monospace" font-size="9.5" font-weight="normal" fill="#E2E8F0" text-anchor="start" >CSS</text>
+<text x="390" y="289" font-family="'JetBrains Mono','Cascadia Code','Fira Code',Consolas,'SF Mono',Menlo,monospace" font-size="7.5" font-weight="normal" fill="#64748B" text-anchor="start" >1.0%  ·  43 KB</text>
+<rect x="378" y="301" width="4" height="18" rx="2" fill="#94A3B8"/>
+<text x="390" y="309" font-family="'JetBrains Mono','Cascadia Code','Fira Code',Consolas,'SF Mono',Menlo,monospace" font-size="9.5" font-weight="normal" fill="#E2E8F0" text-anchor="start" >CMake</text>
+<text x="390" y="321" font-family="'JetBrains Mono','Cascadia Code','Fira Code',Consolas,'SF Mono',Menlo,monospace" font-size="7.5" font-weight="normal" fill="#64748B" text-anchor="start" >0.3%  ·  12 KB</text>
+<text x="390" y="341" font-family="'JetBrains Mono','Cascadia Code','Fira Code',Consolas,'SF Mono',Menlo,monospace" font-size="9.5" font-weight="normal" fill="#64748B" text-anchor="start" >other</text>
+<text x="390" y="353" font-family="'JetBrains Mono','Cascadia Code','Fira Code',Consolas,'SF Mono',Menlo,monospace" font-size="7.5" font-weight="normal" fill="#334155" text-anchor="start" >0.3%</text>
+<text x="522" y="406" font-family="'JetBrains Mono','Cascadia Code','Fira Code',Consolas,'SF Mono',Menlo,monospace" font-size="7" font-weight="normal" fill="#334155" text-anchor="end" >angle = share of bytes · measured via the GitHub languages API</text>
+</svg>

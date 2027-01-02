@@ -1,0 +1,208 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1100" height="300" viewBox="0 0 1100 300" role="img" aria-labelledby="title desc">
+<title id="title">NOVA - observatory companion unit</title>
+<desc id="desc">NOVA, a small spherical robot with cyan eyes and a magnetic levitation ring, hovers beside its specification sheet: curious personality, dual optics, two small arms, duties that include watching the code, scanning the sky, fixing small things and napping.</desc>
+<style>
+.nova-bob { animation: novaBob 3.2s ease-in-out infinite; }
+@keyframes novaBob { 0%,100% { transform: translateY(0) } 50% { transform: translateY(-4px) } }
+.nova-ring { animation: novaRing 1.6s ease-in-out infinite; transform-origin: center; }
+@keyframes novaRing { 0%,100% { opacity: .55 } 50% { opacity: 1 } }
+.nova-tip { animation: novaTip 2.4s ease-in-out infinite; }
+@keyframes novaTip { 0%,100% { opacity: .4 } 50% { opacity: 1 } }
+.nova-blink { animation: novaBlink 4.3s ease-in-out infinite; transform-origin: center; transform-box: fill-box; }
+@keyframes novaBlink { 0%,44%,50%,100% { transform: scaleY(1) } 47% { transform: scaleY(.08) } }
+.nova-look { animation: novaLook 11s ease-in-out infinite; }
+@keyframes novaLook { 0%,30%,100% { transform: translate(0,0) } 36%,52% { transform: translate(-2.5px,1px) } 60%,78% { transform: translate(2px,-1px) } }
+.nova-zz { animation: novaZz 3s ease-in-out infinite; opacity: 0 }
+@keyframes novaZz { 0% { transform: translate(0,0); opacity: 0 } 25% { opacity: .9 } 100% { transform: translate(6px,-16px); opacity: 0 } }
+.nova-wave { animation: novaWave 1.4s ease-in-out infinite; transform-origin: 21px 4px; }
+@keyframes novaWave { 0%,100% { transform: rotate(0deg) } 50% { transform: rotate(-35deg) } }
+.nova-scan { animation: novaScan 2.2s linear infinite; }
+@keyframes novaScan { 0% { transform: translateX(-9px); opacity: 0 } 15% { opacity: .9 } 85% { opacity: .9 } 100% { transform: translateX(9px); opacity: 0 } }
+
+.tw { animation: twinkle 4s ease-in-out infinite; }
+@keyframes twinkle { 0%,100% { opacity: .25 } 50% { opacity: 1 } }
+
+.mote { offset-path: path('M60,120 C 140,40 250,60 220,150 C 200,230 90,220 60,120'); animation: mote 10s ease-in-out infinite; }
+@keyframes mote { from { offset-distance: 0% } to { offset-distance: 100% } }
+.nova-drift { animation: drift 10s ease-in-out infinite; }
+@keyframes drift { 0%,100% { transform: translate(0,0) } 30% { transform: translate(28px,-18px) } 60% { transform: translate(-12px,22px) } }
+.react { opacity: 0; animation: react 14s linear infinite; }
+@keyframes react { 0%,63% { opacity: 0 } 65%,74% { opacity: 1 } 76%,100% { opacity: 0 } }
+.meteor { opacity: 0; offset-path: path('M300,20 L120,90'); animation: meteor 14s linear infinite; }
+@keyframes meteor { 0%,60% { opacity: 0; offset-distance: 0% } 62% { opacity: 1 } 66% { opacity: 0; offset-distance: 100% } 100% { opacity: 0; offset-distance: 100% } }
+.scanbeam { animation: beam 10s linear infinite; transform-origin: 0 0; opacity: 0; }
+@keyframes beam { 0%,36% { opacity: 0 } 40%,52% { opacity: .35 } 56%,100% { opacity: 0 } }
+.typed { animation: typed 6s steps(40) infinite; }
+</style>
+<defs>
+<radialGradient id="nova-body" cx="0.35" cy="0.3" r="0.8">
+  <stop offset="0%" stop-color="#FFFFFF"/>
+  <stop offset="45%" stop-color="#E2E8F0"/>
+  <stop offset="100%" stop-color="#8A9BB5"/>
+</radialGradient>
+<linearGradient id="nova-visor" x1="0" y1="0" x2="0" y2="1">
+  <stop offset="0%" stop-color="#101A3A"/>
+  <stop offset="100%" stop-color="#0B1026"/>
+</linearGradient>
+<radialGradient id="nova-ringglow" cx="0.5" cy="0.5" r="0.5">
+  <stop offset="0%" stop-color="#8B5CF6" stop-opacity=".9"/>
+  <stop offset="100%" stop-color="#8B5CF6" stop-opacity="0"/>
+</radialGradient>
+
+<filter id="nova-glow" x="-60%" y="-60%" width="220%" height="220%">
+  <feGaussianBlur stdDeviation="2.2" result="b"/>
+  <feComponentTransfer in="b" result="g"><feFuncA type="linear" slope="1.2"/></feComponentTransfer>
+  <feMerge><feMergeNode in="g"/><feMergeNode in="SourceGraphic"/></feMerge>
+</filter>
+<filter id="softglow" x="-60%" y="-60%" width="220%" height="220%">
+  <feGaussianBlur stdDeviation="2.5" result="b"/>
+  <feComponentTransfer in="b" result="g"><feFuncA type="linear" slope="1"/></feComponentTransfer>
+  <feMerge><feMergeNode in="g"/><feMergeNode in="SourceGraphic"/></feMerge>
+</filter>
+<linearGradient id="meteorgrad" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#FFF" stop-opacity=".95"/><stop offset="1" stop-color="#FFF" stop-opacity="0"/></linearGradient>
+<linearGradient id="beamgrad" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#00E5FF" stop-opacity=".6"/><stop offset="1" stop-color="#00E5FF" stop-opacity="0"/></linearGradient>
+</defs>
+<rect width="1100" height="300" fill="#050816"/>
+<rect x="20" y="20" width="330" height="260" rx="10" fill="#0B1026" stroke="#1E293B" stroke-width="1" opacity="1"/>
+<clipPath id="stageclip"><rect x="20" y="20" width="330" height="260" rx="10"/></clipPath>
+<g clip-path="url(#stageclip)"><circle class="tw" cx="352.9" cy="77.5" r="0.84" fill="#7DD3FC" opacity="0.71" style="animation-duration:3.5s;animation-delay:-2.1s"/>
+<circle class="tw" cx="240.2" cy="91.5" r="0.43" fill="#00E5FF" opacity="0.71" style="animation-duration:2.9s;animation-delay:-1.8s"/>
+<circle class="tw" cx="211.3" cy="15.9" r="0.47" fill="#E2E8F0" opacity="0.55" style="animation-duration:3.6s;animation-delay:-3.9s"/>
+<circle class="tw" cx="287.8" cy="164.7" r="1.21" fill="#E2E8F0" opacity="0.62" style="animation-duration:3.3s;animation-delay:-0.7s"/>
+<circle class="tw" cx="349.5" cy="74.5" r="1.27" fill="#E2E8F0" opacity="0.93" style="animation-duration:7s;animation-delay:-3.3s"/>
+<circle class="tw" cx="15" cy="9.9" r="0.88" fill="#E2E8F0" opacity="0.76" style="animation-duration:3.8s;animation-delay:-5.7s"/>
+<circle class="tw" cx="122.3" cy="154.7" r="0.43" fill="#00E5FF" opacity="0.44" style="animation-duration:5.4s;animation-delay:-5.6s"/>
+<circle class="tw" cx="173.2" cy="213.2" r="1.19" fill="#E2E8F0" opacity="0.4" style="animation-duration:5.6s;animation-delay:-4.3s"/>
+<circle class="tw" cx="60.2" cy="37.8" r="1.49" fill="#7DD3FC" opacity="0.7" style="animation-duration:6.8s;animation-delay:-4.4s"/>
+<circle class="tw" cx="84.5" cy="129.2" r="0.45" fill="#E2E8F0" opacity="0.61" style="animation-duration:6.8s;animation-delay:-6.6s"/>
+<circle class="tw" cx="179.3" cy="111" r="1.41" fill="#7DD3FC" opacity="0.85" style="animation-duration:6.8s;animation-delay:-2.3s"/>
+<circle class="tw" cx="274.2" cy="37.6" r="1.18" fill="#E2E8F0" opacity="0.38" style="animation-duration:6.1s;animation-delay:-3.9s"/>
+<circle class="tw" cx="140" cy="139.3" r="1.4" fill="#00E5FF" opacity="0.47" style="animation-duration:6.8s;animation-delay:-4.6s"/>
+<circle class="tw" cx="150.3" cy="115.5" r="1.05" fill="#E2E8F0" opacity="0.43" style="animation-duration:4.5s;animation-delay:-4.7s"/>
+<circle class="tw" cx="277.8" cy="248.8" r="1.48" fill="#00E5FF" opacity="0.91" style="animation-duration:6.1s;animation-delay:-1.6s"/>
+<circle class="tw" cx="115.9" cy="108.6" r="0.41" fill="#E2E8F0" opacity="0.69" style="animation-duration:4.8s;animation-delay:-5.5s"/>
+<circle class="tw" cx="30" cy="172.8" r="0.85" fill="#E2E8F0" opacity="0.81" style="animation-duration:6.3s;animation-delay:-0.8s"/>
+<circle class="tw" cx="197.3" cy="191.7" r="1.05" fill="#7DD3FC" opacity="0.53" style="animation-duration:3.5s;animation-delay:-1.8s"/>
+<circle class="tw" cx="208.7" cy="202.7" r="1.25" fill="#E2E8F0" opacity="0.73" style="animation-duration:4.1s;animation-delay:-5.5s"/>
+<circle class="tw" cx="95.8" cy="3.5" r="0.95" fill="#E2E8F0" opacity="0.65" style="animation-duration:4.9s;animation-delay:-3.2s"/>
+<circle class="tw" cx="119.6" cy="156.9" r="0.61" fill="#7DD3FC" opacity="0.66" style="animation-duration:5.8s;animation-delay:-0.6s"/>
+<circle class="tw" cx="109.3" cy="142.6" r="1.06" fill="#7DD3FC" opacity="0.69" style="animation-duration:4.4s;animation-delay:-4.5s"/>
+<circle class="tw" cx="302.9" cy="82.2" r="1.59" fill="#E2E8F0" opacity="0.51" style="animation-duration:6.9s;animation-delay:-6.8s"/>
+<circle class="tw" cx="341.9" cy="64.9" r="0.7" fill="#E2E8F0" opacity="0.46" style="animation-duration:5.9s;animation-delay:-1.5s"/>
+<circle class="tw" cx="106.3" cy="196.5" r="0.83" fill="#E2E8F0" opacity="0.71" style="animation-duration:4.4s;animation-delay:-5.7s"/>
+<circle class="tw" cx="212.3" cy="12.9" r="0.76" fill="#7DD3FC" opacity="0.55" style="animation-duration:4.9s;animation-delay:-3.1s"/>
+<circle class="tw" cx="274.5" cy="122.8" r="1.14" fill="#E2E8F0" opacity="0.43" style="animation-duration:4s;animation-delay:-4.3s"/>
+<circle class="tw" cx="352.7" cy="222.7" r="0.77" fill="#E2E8F0" opacity="0.53" style="animation-duration:4.8s;animation-delay:-6.2s"/>
+<circle class="tw" cx="282.9" cy="208" r="0.91" fill="#E2E8F0" opacity="0.69" style="animation-duration:5.7s;animation-delay:-2.6s"/>
+<circle class="tw" cx="200.7" cy="56" r="0.51" fill="#E2E8F0" opacity="0.86" style="animation-duration:5s;animation-delay:-4.8s"/>
+<circle class="tw" cx="22.6" cy="200.6" r="1.55" fill="#7DD3FC" opacity="0.83" style="animation-duration:5.7s;animation-delay:-2s"/>
+<circle class="tw" cx="67.7" cy="157.4" r="1.22" fill="#E2E8F0" opacity="0.68" style="animation-duration:5.9s;animation-delay:-5.8s"/>
+<circle class="tw" cx="299.6" cy="134.8" r="0.88" fill="#E2E8F0" opacity="0.9" style="animation-duration:6.9s;animation-delay:-2.1s"/>
+<circle class="tw" cx="268.1" cy="196" r="0.66" fill="#7DD3FC" opacity="0.72" style="animation-duration:2.6s;animation-delay:-5.8s"/>
+<circle class="tw" cx="112.7" cy="123" r="0.91" fill="#7DD3FC" opacity="0.44" style="animation-duration:5.6s;animation-delay:-4.1s"/>
+<circle class="tw" cx="110.4" cy="247" r="1.34" fill="#7DD3FC" opacity="0.65" style="animation-duration:2.6s;animation-delay:-6.2s"/>
+<circle class="tw" cx="303.4" cy="195" r="0.54" fill="#00E5FF" opacity="0.55" style="animation-duration:4.2s;animation-delay:-5.8s"/>
+<circle class="tw" cx="167.2" cy="111.8" r="1.19" fill="#E2E8F0" opacity="0.51" style="animation-duration:5.8s;animation-delay:-0.2s"/>
+<circle class="tw" cx="215.5" cy="227.3" r="1.13" fill="#E2E8F0" opacity="0.74" style="animation-duration:3.6s;animation-delay:-5.1s"/>
+<circle class="tw" cx="275.8" cy="248.2" r="1.17" fill="#E2E8F0" opacity="0.63" style="animation-duration:3.3s;animation-delay:-5.5s"/>
+<circle class="tw" cx="309.2" cy="104.8" r="1.27" fill="#E2E8F0" opacity="0.85" style="animation-duration:5.6s;animation-delay:-4.5s"/>
+<circle class="tw" cx="41.8" cy="244.2" r="0.88" fill="#E2E8F0" opacity="0.73" style="animation-duration:2.8s;animation-delay:-0.3s"/>
+<circle class="tw" cx="85" cy="195" r="1.58" fill="#E2E8F0" opacity="0.64" style="animation-duration:4.4s;animation-delay:-4.1s"/>
+<circle class="tw" cx="128.4" cy="198.8" r="0.69" fill="#E2E8F0" opacity="0.82" style="animation-duration:3.7s;animation-delay:-1.2s"/>
+<circle class="tw" cx="129.1" cy="248.6" r="0.69" fill="#E2E8F0" opacity="0.54" style="animation-duration:6.5s;animation-delay:-3.3s"/>
+<circle class="tw" cx="338.7" cy="110.3" r="1.36" fill="#00E5FF" opacity="0.86" style="animation-duration:6s;animation-delay:-0.5s"/>
+<circle class="tw" cx="54.9" cy="69.2" r="1.39" fill="#7DD3FC" opacity="0.46" style="animation-duration:6.6s;animation-delay:-1.8s"/>
+<circle class="tw" cx="308.9" cy="149.9" r="1.57" fill="#E2E8F0" opacity="0.9" style="animation-duration:5.6s;animation-delay:-1.5s"/>
+<circle class="tw" cx="184.1" cy="6.9" r="0.92" fill="#E2E8F0" opacity="0.68" style="animation-duration:6.3s;animation-delay:-2.2s"/>
+<circle class="tw" cx="52.2" cy="186.5" r="0.97" fill="#7DD3FC" opacity="0.88" style="animation-duration:4.3s;animation-delay:-2s"/>
+<circle class="tw" cx="199.7" cy="243.2" r="1.11" fill="#E2E8F0" opacity="0.89" style="animation-duration:2.9s;animation-delay:-2s"/>
+<circle class="tw" cx="55.2" cy="133.1" r="0.88" fill="#E2E8F0" opacity="0.44" style="animation-duration:6.4s;animation-delay:-4.5s"/>
+<circle class="tw" cx="198.8" cy="248.9" r="1.55" fill="#7DD3FC" opacity="0.65" style="animation-duration:4.2s;animation-delay:-6.9s"/>
+<circle class="tw" cx="263" cy="230.8" r="1.04" fill="#E2E8F0" opacity="0.64" style="animation-duration:3.5s;animation-delay:-0.1s"/>
+<circle class="tw" cx="236.6" cy="176.4" r="0.92" fill="#7DD3FC" opacity="0.48" style="animation-duration:5.1s;animation-delay:-5s"/>
+<circle class="tw" cx="357" cy="138.8" r="1.54" fill="#E2E8F0" opacity="0.82" style="animation-duration:2.9s;animation-delay:-0.4s"/>
+<circle class="tw" cx="73.7" cy="178" r="0.5" fill="#E2E8F0" opacity="0.65" style="animation-duration:2.9s;animation-delay:-6.9s"/>
+<circle class="tw" cx="101.4" cy="193.8" r="1.16" fill="#E2E8F0" opacity="0.61" style="animation-duration:4.7s;animation-delay:-6.5s"/>
+<circle class="tw" cx="319.9" cy="116.7" r="0.49" fill="#E2E8F0" opacity="0.91" style="animation-duration:3.3s;animation-delay:-5.8s"/>
+<circle class="tw" cx="251.7" cy="70.2" r="1.32" fill="#E2E8F0" opacity="0.78" style="animation-duration:5.6s;animation-delay:-4s"/>
+<circle class="tw" cx="189" cy="209.1" r="0.74" fill="#E2E8F0" opacity="0.76" style="animation-duration:6.2s;animation-delay:-5.1s"/>
+<circle class="tw" cx="318.7" cy="53.1" r="0.75" fill="#00E5FF" opacity="0.78" style="animation-duration:6.5s;animation-delay:-1.5s"/>
+<circle class="tw" cx="264.1" cy="21.6" r="1.59" fill="#E2E8F0" opacity="0.74" style="animation-duration:6.4s;animation-delay:-5.8s"/>
+<circle class="tw" cx="198.2" cy="136.1" r="1.29" fill="#E2E8F0" opacity="0.73" style="animation-duration:5.4s;animation-delay:-4.5s"/>
+<circle class="tw" cx="46.7" cy="203.7" r="0.71" fill="#7DD3FC" opacity="0.42" style="animation-duration:3.1s;animation-delay:-4.9s"/>
+<circle class="tw" cx="139.5" cy="223.1" r="1.32" fill="#E2E8F0" opacity="0.94" style="animation-duration:5.8s;animation-delay:-5.1s"/>
+<circle class="tw" cx="169.8" cy="46.5" r="0.86" fill="#E2E8F0" opacity="0.71" style="animation-duration:3.1s;animation-delay:-1.9s"/>
+<circle class="tw" cx="322.8" cy="22.7" r="1.43" fill="#7DD3FC" opacity="0.64" style="animation-duration:5.2s;animation-delay:-2.5s"/>
+<circle class="tw" cx="48.5" cy="70" r="1.36" fill="#7DD3FC" opacity="0.76" style="animation-duration:6.3s;animation-delay:-4s"/>
+<circle class="tw" cx="115.7" cy="178.2" r="1.43" fill="#00E5FF" opacity="0.56" style="animation-duration:4.6s;animation-delay:-1.2s"/><line class="meteor" x1="0" y1="0" x2="-50" y2="20" stroke="url(#meteorgrad)" stroke-width="1.5"/><circle class="mote" r="2.4" fill="#00E5FF" filter="url(#softglow)"/></g>
+<path d="M20,28 V20 H28 M342,20 H350 V28 M350,272 V280 H342 M28,280 H20 V272" fill="none" stroke="#00E5FF" stroke-width="1.2" opacity="0.8"/>
+<text x="32" y="38" font-family="'JetBrains Mono','Cascadia Code','Fira Code',Consolas,'SF Mono',Menlo,monospace" font-size="8" font-weight="normal" fill="#64748B" text-anchor="start" letter-spacing="1.5" >UNIT NOVA-01 · LIVE FEED</text>
+<text x="338" y="38" font-family="'JetBrains Mono','Cascadia Code','Fira Code',Consolas,'SF Mono',Menlo,monospace" font-size="8" font-weight="normal" fill="#00E5FF" text-anchor="end" letter-spacing="1.5" class="tw">REC ●</text>
+<g transform="translate(185,150)">
+  <g class="nova-drift">
+    <polygon class="scanbeam" points="0,10 -70,120 70,120" fill="url(#beamgrad)" transform="scale(1.6)"/>
+    
+<g transform="translate(0,0) scale(1.6)" class="">
+ <g class="nova-bob">
+  <!-- magnetic propulsion ring -->
+  <ellipse cx="0" cy="34" rx="22" ry="7" fill="url(#nova-ringglow)" class="nova-ring"/>
+  <ellipse cx="0" cy="30" rx="17" ry="4.5" fill="none" stroke="#8B5CF6" stroke-width="1.6" opacity=".9"/>
+  <ellipse cx="0" cy="30" rx="10" ry="2.4" fill="none" stroke="#00E5FF" stroke-width="1" opacity=".7" class="nova-ring"/>
+  <!-- arms -->
+  <g class="">
+    <path d="M21,4 L29,13" stroke="#B9C4D6" stroke-width="3" stroke-linecap="round"/>
+    <circle cx="30" cy="14" r="3" fill="#E2E8F0" stroke="#8A9BB5" stroke-width=".8"/>
+  </g>
+  <path d="M-21,4 L-29,13" stroke="#B9C4D6" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="-30" cy="14" r="3" fill="#E2E8F0" stroke="#8A9BB5" stroke-width=".8"/>
+  <!-- antenna -->
+  <line x1="0" y1="-22" x2="0" y2="-30" stroke="#B9C4D6" stroke-width="1.6"/>
+  <circle cx="0" cy="-31.5" r="2.4" fill="#00E5FF" class="nova-tip" filter="url(#nova-glow)"/>
+  <!-- body -->
+  <circle cx="0" cy="0" r="22" fill="url(#nova-body)" stroke="#C7D2E3" stroke-width=".8"/>
+  <ellipse cx="-8" cy="-13" rx="6" ry="3.2" fill="#FFFFFF" opacity=".35" transform="rotate(-25 -8 -13)"/>
+  <circle cx="-17" cy="8" r="1.6" fill="#8B5CF6" opacity=".9"/>
+  <circle cx="17" cy="8" r="1.6" fill="#8B5CF6" opacity=".9"/>
+  <!-- visor -->
+  <rect x="-16" y="-10" width="32" height="16" rx="7" fill="url(#nova-visor)" stroke="#1B2A4A" stroke-width=".8"/>
+  <g filter="url(#nova-glow)"><g class="nova-look"><rect class="nova-blink" x="-12" y="-5" width="8" height="6.5" rx="2.5" fill="#00E5FF"/><rect class="nova-blink" x="4" y="-5" width="8" height="6.5" rx="2.5" fill="#00E5FF"/></g></g>
+  
+  
+ </g>
+</g>
+    <g class="react" transform="scale(1.6)">
+      <rect x="-16" y="-10" width="32" height="16" rx="7" fill="url(#nova-visor)"/>
+      <g filter="url(#nova-glow)"><circle cx="-8" cy="-2" r="4.2" fill="#00E5FF"/><circle cx="8" cy="-2" r="4.2" fill="#00E5FF"/>
+      <circle cx="-8" cy="-2" r="1.6" fill="#0B1026"/><circle cx="8" cy="-2" r="1.6" fill="#0B1026"/></g>
+    </g>
+  </g>
+</g>
+<rect x="372" y="20" width="708" height="260" rx="10" fill="#0F172A" stroke="#1E293B" stroke-width="1" opacity="1"/>
+<path d="M372,28 V20 H380 M1072,20 H1080 V28 M1080,272 V280 H1072 M380,280 H372 V272" fill="none" stroke="#00E5FF" stroke-width="1.2" opacity="0.8"/>
+<g transform="translate(390,36)">
+  <rect x="0" y="0" width="3" height="18" fill="#00E5FF"/>
+  <text x="12" y="13" font-family="'JetBrains Mono','Cascadia Code','Fira Code',Consolas,'SF Mono',Menlo,monospace" font-size="10" font-weight="normal" fill="#00E5FF" text-anchor="start" letter-spacing="2.5" >UNIT 01</text>
+  <text x="85" y="13" font-family="'Segoe UI','Inter','Helvetica Neue',Arial,sans-serif" font-size="11" font-weight="600" fill="#E2E8F0" text-anchor="start" letter-spacing="2.5" >NOVA</text>
+  <line x1="0" y1="26" x2="672" y2="26" stroke="#1E293B" stroke-width="1"/>
+</g>
+<text x="390" y="82" font-family="'Segoe UI','Inter','Helvetica Neue',Arial,sans-serif" font-size="12" font-weight="600" fill="#7DD3FC" text-anchor="start" >Nocturnal Observatory Vector Assistant</text>
+<text x="390" y="112" font-family="'JetBrains Mono','Cascadia Code','Fira Code',Consolas,'SF Mono',Menlo,monospace" font-size="8.5" font-weight="normal" fill="#8B5CF6" text-anchor="start" letter-spacing="1.8" >CHASSIS</text>
+<text x="512" y="112" font-family="'JetBrains Mono','Cascadia Code','Fira Code',Consolas,'SF Mono',Menlo,monospace" font-size="11" font-weight="normal" fill="#E2E8F0" text-anchor="start" >44 mm spherical shell, silver alloy, one antenna beacon</text>
+<line x1="390" y1="120" x2="1062" y2="120" stroke="#1E293B" stroke-width=".6"/>
+<text x="390" y="136" font-family="'JetBrains Mono','Cascadia Code','Fira Code',Consolas,'SF Mono',Menlo,monospace" font-size="8.5" font-weight="normal" fill="#8B5CF6" text-anchor="start" letter-spacing="1.8" >OPTICS</text>
+<text x="512" y="136" font-family="'JetBrains Mono','Cascadia Code','Fira Code',Consolas,'SF Mono',Menlo,monospace" font-size="11" font-weight="normal" fill="#E2E8F0" text-anchor="start" >dual cyan photon eyes · blink, squint, stare at visitors</text>
+<line x1="390" y1="144" x2="1062" y2="144" stroke="#1E293B" stroke-width=".6"/>
+<text x="390" y="160" font-family="'JetBrains Mono','Cascadia Code','Fira Code',Consolas,'SF Mono',Menlo,monospace" font-size="8.5" font-weight="normal" fill="#8B5CF6" text-anchor="start" letter-spacing="1.8" >PROPULSION</text>
+<text x="512" y="160" font-family="'JetBrains Mono','Cascadia Code','Fira Code',Consolas,'SF Mono',Menlo,monospace" font-size="11" font-weight="normal" fill="#E2E8F0" text-anchor="start" >magnetic levitation ring (ultraviolet field, 1.6 s pulse)</text>
+<line x1="390" y1="168" x2="1062" y2="168" stroke="#1E293B" stroke-width=".6"/>
+<text x="390" y="184" font-family="'JetBrains Mono','Cascadia Code','Fira Code',Consolas,'SF Mono',Menlo,monospace" font-size="8.5" font-weight="normal" fill="#8B5CF6" text-anchor="start" letter-spacing="1.8" >MANIPULATORS</text>
+<text x="512" y="184" font-family="'JetBrains Mono','Cascadia Code','Fira Code',Consolas,'SF Mono',Menlo,monospace" font-size="11" font-weight="normal" fill="#E2E8F0" text-anchor="start" >two small arms - good for cables, bad for coffee</text>
+<line x1="390" y1="192" x2="1062" y2="192" stroke="#1E293B" stroke-width=".6"/>
+<text x="390" y="208" font-family="'JetBrains Mono','Cascadia Code','Fira Code',Consolas,'SF Mono',Menlo,monospace" font-size="8.5" font-weight="normal" fill="#8B5CF6" text-anchor="start" letter-spacing="1.8" >PERSONALITY</text>
+<text x="512" y="208" font-family="'JetBrains Mono','Cascadia Code','Fira Code',Consolas,'SF Mono',Menlo,monospace" font-size="11" font-weight="normal" fill="#E2E8F0" text-anchor="start" >curious, mildly nosy, afraid of nothing except empty commit logs</text>
+<line x1="390" y1="216" x2="1062" y2="216" stroke="#1E293B" stroke-width=".6"/>
+<text x="390" y="232" font-family="'JetBrains Mono','Cascadia Code','Fira Code',Consolas,'SF Mono',Menlo,monospace" font-size="8.5" font-weight="normal" fill="#8B5CF6" text-anchor="start" letter-spacing="1.8" >DUTIES</text>
+<text x="512" y="232" font-family="'JetBrains Mono','Cascadia Code','Fira Code',Consolas,'SF Mono',Menlo,monospace" font-size="11" font-weight="normal" fill="#E2E8F0" text-anchor="start" >watches the code · scans the sky · fixes small things · chases motes · naps</text>
+<line x1="390" y1="240" x2="1062" y2="240" stroke="#1E293B" stroke-width=".6"/>
+<text x="1062" y="266" font-family="'JetBrains Mono','Cascadia Code','Fira Code',Consolas,'SF Mono',Menlo,monospace" font-size="7.5" font-weight="normal" fill="#64748B" text-anchor="end" letter-spacing="0.8" >STATUS: ONLINE · reacts to meteors every 14 s · looks at you every 11 s</text>
+</svg>
